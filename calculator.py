@@ -12,3 +12,9 @@ def divide(a, b):
         return 'Error: division by zero'
 def power(a, b):
     return a ** b
+import math
+def sqrt(a):
+    if a >= 0:
+        return math.sqrt(a)
+    else:
+        return 'Error: negative number'
