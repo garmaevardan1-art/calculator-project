@@ -12,3 +12,5 @@ def divide(a, b):
         return 'Error: division by zero'
 def power(a, b):
     return a ** b
+def modulus(a, b):
+    return a % b
